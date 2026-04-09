@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+    
+ <!-- chatbot section -->
+
+
+
+ <section>
+     <!-- Chatbot Toggle Button -->
+<button id="chatbot-toggle" class="chatbot-toggle">💬</button>
+
+<!-- Chatbot Panel -->
+<div id="chatbot-panel" class="chatbot-panel hidden">
+  <div class="chatbot-header">
+    <span>Dashboard Assistant</span>
+    <button id="chatbot-close">✕</button>
+  </div>
+
+  <div id="chatbot-messages" class="chatbot-messages"></div>
+
+  <div class="chatbot-input-row">
+    <input
+      id="chatbot-input"
+      type="text"
+      placeholder="Ask about events, weather, modes..."
+    />
+    <button id="chatbot-send">Send</button>
+  </div>
+</div>
+ </section>
+
+
+
+
+
+<script src="chat-ui.js"></script>
+<script src="chat-data.js"></script>
+<script src="chat-parser.js"></script>
+<script src="chat-actions.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>
